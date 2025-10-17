@@ -1,0 +1,23 @@
+1. Utiliza alguna herramienta para obtener el código de cada color utilizado en la
+aplicación y guárdalos en un fichero de typescript para los colores de tu aplicación.
+
+
+
+
+
+
+2. Basándote en el principio de Atomic Design, explica cómo has organizado los
+elementos visuales que conforman la app en componentes core de React Native y los
+tuyos propios. Recuerda indicar el nombre de los componentes.
+
+
+
+3. Explica, apoyándote en el código, como has realizado la implementación de algún
+componente propio.
+
+
+
+
+4. Indica en una tabla cuáles han sido los iconos que has incorporado a tu proyecto y
+cómo los has implementado. Si son de la misma librería, basta con explicar la
+implementación de uno.
