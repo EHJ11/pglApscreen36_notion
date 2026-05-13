@@ -1,13 +1,12 @@
 import React from "react";
 import { View, Text, TouchableOpacity, StyleSheet } from "react-native";
-import FontAwesome6 from "@expo/vector-icons/FontAwesome6";
 import AntDesign from "@expo/vector-icons/AntDesign";
 import Entypo from "@expo/vector-icons/Entypo";
 
 const Header = () => (
   <View style={styles.header}>
     <View style={styles.left}>
-      <FontAwesome6 name="face-laugh" size={24} color="black" />
+      <Text style={styles.avatar}>😊</Text>
       <Text style={styles.title}>Ness Notion</Text>
       <AntDesign name="down" size={14} color="gray" />
     </View>
@@ -30,9 +29,13 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
   },
+  avatar: {
+    fontSize: 22,
+    marginRight: 6,
+  },
   title: {
     fontSize: 18,
     fontWeight: "600",
-    marginHorizontal: 6,
+    marginRight: 6,
   },
 });

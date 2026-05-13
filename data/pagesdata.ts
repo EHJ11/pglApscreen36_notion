@@ -30,8 +30,8 @@ export const favorites = [
   {
     id: "2",
     name: "Task List",
-    iconLib: "AntDesign",
-    iconName: "checksquare",
+    iconLib: "MaterialIcons",
+    iconName: "check-box",
     iconBg: "#E8F5E9",
   },
   {

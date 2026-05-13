@@ -1,5 +1,6 @@
 import React from "react";
-import { SafeAreaView, ScrollView, StyleSheet, View, Text } from "react-native";
+import { ScrollView, StyleSheet, View, Text, StatusBar } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import Header from "./components/Header";
 import Card from "./components/card";
 import ListItem from "./components/ListItem";
@@ -9,7 +10,8 @@ import { recentPages, favorites, privatePages } from "./data/pagesdata";
 
 export default function App() {
   return (
-    <SafeAreaView style={styles.container}>
+    <SafeAreaView style={styles.container} edges={["top", "bottom"]}>
+      <StatusBar barStyle="dark-content" backgroundColor="#fff" />
       <ScrollView>
         <Header />
 

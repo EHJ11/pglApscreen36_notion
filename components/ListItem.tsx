@@ -80,9 +80,9 @@ const styles = StyleSheet.create({
     marginRight: 8,
   },
   iconContainer: {
-    width: 22,
-    height: 22,
-    borderRadius: 4,
+    width: 30,
+    height: 30,
+    borderRadius: 6,
     justifyContent: "center",
     alignItems: "center",
     marginRight: 10,
